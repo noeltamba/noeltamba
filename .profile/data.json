@@ -1,5 +1,5 @@
 {
- "key": "850bd017",
+ "key": "bcfb2458",
  "stars": 1,
  "contributions": 93,
  "repos": 3,
@@ -130,9 +130,13 @@
    {
     "c": 1,
     "day": 18,
-    "today": true
+    "today": false
    },
-   null
+   {
+    "c": 0,
+    "day": 19,
+    "today": true
+   }
   ]
  ],
  "streak": {

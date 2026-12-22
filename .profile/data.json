@@ -1,5 +1,5 @@
 {
- "key": "d23f150",
+ "key": "45134591",
  "stars": 1,
  "contributions": 94,
  "repos": 3,
@@ -110,9 +110,13 @@
    {
     "c": 1,
     "day": 21,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 22,
     "today": true
    },
-   null,
    null,
    null,
    null,

@@ -1,5 +1,5 @@
 {
- "key": "45134591",
+ "key": "cbb18711",
  "stars": 1,
  "contributions": 94,
  "repos": 3,
@@ -115,16 +115,20 @@
    {
     "c": 0,
     "day": 22,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 23,
     "today": true
    },
-   null,
    null,
    null,
    null
   ]
  ],
  "streak": {
-  "current": 1,
+  "current": 0,
   "longest": 4
  },
  "pins": [

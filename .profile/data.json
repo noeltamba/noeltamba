@@ -1,5 +1,5 @@
 {
- "key": "cbb18711",
+ "key": "3a0db52",
  "stars": 1,
  "contributions": 94,
  "repos": 3,
@@ -120,9 +120,13 @@
    {
     "c": 0,
     "day": 23,
+    "today": false
+   },
+   {
+    "c": 0,
+    "day": 24,
     "today": true
    },
-   null,
    null,
    null
   ]
